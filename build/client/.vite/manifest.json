@@ -1,0 +1,165 @@
+{
+  "_Product-uX4uKJyZ.js": {
+    "file": "assets/Product-uX4uKJyZ.js",
+    "name": "Product",
+    "imports": [
+      "_chunk-C37GKA54-CDGxF52t.js"
+    ]
+  },
+  "_XMarkIcon-BNWiNyrc.js": {
+    "file": "assets/XMarkIcon-BNWiNyrc.js",
+    "name": "XMarkIcon",
+    "imports": [
+      "_chunk-C37GKA54-CDGxF52t.js",
+      "_index-CDdPyi24.js"
+    ]
+  },
+  "_chunk-C37GKA54-CDGxF52t.js": {
+    "file": "assets/chunk-C37GKA54-CDGxF52t.js",
+    "name": "chunk-C37GKA54"
+  },
+  "_client-CWShTxdr.js": {
+    "file": "assets/client-CWShTxdr.js",
+    "name": "client",
+    "imports": [
+      "_chunk-C37GKA54-CDGxF52t.js",
+      "_index-CL3ph5rL.js"
+    ]
+  },
+  "_index-5QyvohDD.css": {
+    "file": "assets/index-5QyvohDD.css",
+    "src": "_index-5QyvohDD.css"
+  },
+  "_index-CDdPyi24.js": {
+    "file": "assets/index-CDdPyi24.js",
+    "name": "index",
+    "imports": [
+      "_index-CL3ph5rL.js"
+    ]
+  },
+  "_index-CL3ph5rL.js": {
+    "file": "assets/index-CL3ph5rL.js",
+    "name": "index",
+    "imports": [
+      "_chunk-C37GKA54-CDGxF52t.js"
+    ]
+  },
+  "src/assets/Iso14001.png": {
+    "file": "assets/Iso14001-CE1o9c4e.png",
+    "src": "src/assets/Iso14001.png"
+  },
+  "src/assets/Iso45001.png": {
+    "file": "assets/Iso45001-BTg36T9X.png",
+    "src": "src/assets/Iso45001.png"
+  },
+  "src/assets/Iso9001.png": {
+    "file": "assets/Iso9001-CEHHHzuA.png",
+    "src": "src/assets/Iso9001.png"
+  },
+  "src/assets/bannerBG.jpg": {
+    "file": "assets/bannerBG-DFBJVejV.jpg",
+    "src": "src/assets/bannerBG.jpg"
+  },
+  "src/assets/logo_supersiesta.png": {
+    "file": "assets/logo_supersiesta-gq1amm6W.png",
+    "src": "src/assets/logo_supersiesta.png"
+  },
+  "src/assets/react.svg": {
+    "file": "assets/react-CHdo91hT.svg",
+    "src": "src/assets/react.svg"
+  },
+  "src/catchall.jsx?__react-router-build-client-route": {
+    "file": "assets/catchall-CthTyxPB.js",
+    "name": "catchall",
+    "src": "src/catchall.jsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_chunk-C37GKA54-CDGxF52t.js"
+    ],
+    "css": [
+      "assets/index-5QyvohDD.css"
+    ],
+    "assets": [
+      "assets/react-CHdo91hT.svg"
+    ]
+  },
+  "src/entry.client.jsx": {
+    "file": "assets/entry.client-BW0Ce8cK.js",
+    "name": "entry.client",
+    "src": "src/entry.client.jsx",
+    "isEntry": true,
+    "imports": [
+      "_chunk-C37GKA54-CDGxF52t.js",
+      "_client-CWShTxdr.js",
+      "_index-CDdPyi24.js",
+      "_index-CL3ph5rL.js"
+    ],
+    "css": [
+      "assets/index-5QyvohDD.css"
+    ]
+  },
+  "src/pages/about.jsx?__react-router-build-client-route": {
+    "file": "assets/about-2ZpMRHA_.js",
+    "name": "about",
+    "src": "src/pages/about.jsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_chunk-C37GKA54-CDGxF52t.js"
+    ]
+  },
+  "src/pages/contact.jsx?__react-router-build-client-route": {
+    "file": "assets/contact-Bcfj_lXq.js",
+    "name": "contact",
+    "src": "src/pages/contact.jsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_chunk-C37GKA54-CDGxF52t.js"
+    ]
+  },
+  "src/pages/home.jsx?__react-router-build-client-route": {
+    "file": "assets/home-NmM41MUW.js",
+    "name": "home",
+    "src": "src/pages/home.jsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_chunk-C37GKA54-CDGxF52t.js",
+      "_client-CWShTxdr.js",
+      "_Product-uX4uKJyZ.js",
+      "_index-CL3ph5rL.js"
+    ],
+    "assets": [
+      "assets/Iso9001-CEHHHzuA.png",
+      "assets/Iso14001-CE1o9c4e.png",
+      "assets/Iso45001-BTg36T9X.png",
+      "assets/bannerBG-DFBJVejV.jpg"
+    ]
+  },
+  "src/pages/shop.jsx?__react-router-build-client-route": {
+    "file": "assets/shop-CIUud_6f.js",
+    "name": "shop",
+    "src": "src/pages/shop.jsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_chunk-C37GKA54-CDGxF52t.js",
+      "_Product-uX4uKJyZ.js",
+      "_XMarkIcon-BNWiNyrc.js",
+      "_index-CDdPyi24.js",
+      "_index-CL3ph5rL.js"
+    ]
+  },
+  "src/root.jsx?__react-router-build-client-route": {
+    "file": "assets/root-Bh6-dcnu.js",
+    "name": "root",
+    "src": "src/root.jsx?__react-router-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_chunk-C37GKA54-CDGxF52t.js",
+      "_XMarkIcon-BNWiNyrc.js",
+      "_index-CDdPyi24.js",
+      "_index-CL3ph5rL.js"
+    ],
+    "assets": [
+      "assets/logo_supersiesta-gq1amm6W.png"
+    ]
+  }
+}
